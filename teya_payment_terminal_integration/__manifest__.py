@@ -1,9 +1,14 @@
 {
-    "name": "Teya Payment Terminal (PosLink)",
-    "version": "18.0.2.0.11",
-    "category": "Sales/Point of Sale",
-    "depends": ["point_of_sale", "pos_payment_split"],
-    "license": "OPL-1",
+   
+
+    "name": " Teya Payment Terminal Odoo Point of sale Integration ",
+    "version": "18.0.0.1",
+    'category': 'Sales/Point of Sale',
+    "depends": ['point_of_sale'],
+    "license": "LGPL-3",
+    'website': 'https://tecof.odoo.com',
+    'author': 'Tecof Ltd.',
+    'maintainer': 'Tecof LTD',
     "summary": "Teya terminal payments with equal bill split on POS",
     "description": "Teya PosLink integration for Odoo 18 POS including cancel on terminal, mobile-friendly cancel on payment lines, equal split payments, and exact terminal amounts.",
     "data": [
