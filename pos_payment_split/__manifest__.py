@@ -1,15 +1,20 @@
 # -*- coding: utf-8 -*-
 {
-    "name": "POS Payment Split",
-    "version": "18.0.1.0.26",
-    "category": "Sales/Point of Sale",
+
+    "name": " Teya Payment Terminal Odoo Point of sale Integration ",
+    "version": "18.0.0.1",
+    'category': 'Sales/Point of Sale',
+    "depends": ['point_of_sale'],
+    "license": "LGPL-3",
+    'website': 'https://tecof.odoo.com',
+    'author': 'Tecof Ltd.',
+    'maintainer': 'Tecof LTD',
     "summary": "Split POS payments by fixed amount or percentage (terminal-friendly)",
     "description": """
         Opens a split payment dialog when a payment method is selected.
         Supports amount-based and percentage-based splits with correct
         remaining balance handling. Compatible with Teya and DNA terminal modules.
     """,
-    "author": "Sopan Digital PVT. LTD (Nick)",
     "license": "LGPL-3",
     "depends": ["point_of_sale"],
     "data": [
