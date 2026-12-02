@@ -1,7 +1,7 @@
 {
    
 
-    "name": " Teya Payment Terminal Odoo Point of sale Integration ",
+    "name": " Teya Card Machine Integration ",
     "version": "18.0.0.1",
     'category': 'Sales/Point of Sale',
     "depends": ['point_of_sale'],
@@ -9,7 +9,8 @@
     'website': 'https://tecof.odoo.com',
     'author': 'Tecof Ltd.',
     'maintainer': 'Tecof LTD',
-    "summary": "Teya terminal payments with equal bill split on POS",
+    'images': ['static/description/banner.png'],
+    "summary": "Teya terminal payments with bill split options on Odoo POS",
     "description": "Teya PosLink integration for Odoo 18 POS including cancel on terminal, mobile-friendly cancel on payment lines, equal split payments, and exact terminal amounts.",
     "data": [
         "security/ir.model.access.csv",
